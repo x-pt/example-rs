@@ -1,0 +1,21 @@
+[package]
+name = "example-rs"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.100"
+authors = ["X Author Name <x-pt@example.com>"]
+description = "A nice example project"
+repository = "https://github.com/x-pt/example-rs"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+
+[dev-dependencies]
+husky-rs = "0.4"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.cargo]
+# husky-rs installs Git hooks from its build script and is not referenced in code.
+unused_dependencies = "allow"
